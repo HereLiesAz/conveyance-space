@@ -11,7 +11,6 @@ A grey unknown badge means no recorded outcome. No logs are stored in this READM
 
 | Workflow | Execution | Outcome |
 | --- | --- | --- |
-| Deploy Jekyll with GitHub Pages dependencies preinstalled | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1345297897?workflow=.github%2Fworkflows%2Fjekyll-gh-pages.yml)](https://workflows.hereliesaz.workers.dev/outcome/1345297897?workflow=.github%2Fworkflows%2Fjekyll-gh-pages.yml&view=run) |
 | Labeler | Local | [![Latest outcome](https://workflows.hereliesaz.workers.dev/outcome/1345297897?workflow=.github%2Fworkflows%2Flabel.yml)](https://workflows.hereliesaz.workers.dev/outcome/1345297897?workflow=.github%2Fworkflows%2Flabel.yml&view=run) |
 
 <!-- central-workflow-outcomes:end -->
